@@ -41,3 +41,4 @@ else:
     print("Məlumat student.json faylına yazıldı.")
 
 print("Python layihəmizə xoş gəlmisiniz!")
+print("Uğurlar,", name + "!")
